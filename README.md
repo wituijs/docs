@@ -26,15 +26,17 @@
 
 ## 🔊 支持多端
 
-**web前端架构：Vue3+Pinia+Vite+TS+Element-plus，项目地址：[获取地址](https://www.wit-ui.com/pricing.html) 不开源**
+**web前端架构：Vue3+Pinia+Vite+TS+Element-plus，深度整合了 AI 编程助手 Skill 规范库，项目地址：[获取地址](https://www.wit-ui.com/pricing.html) 不开源**
 
-**移动端跨平台前端架构方案1：Uniapp+Vue3+Pinia+Vite+TS 支持 VScode 编辑器开发，项目地址：[获取地址](https://www.wit-ui.com/pricing.html) 不开源**
+**移动端跨平台前端架构方案1：Uniapp+Vue3+Pinia+Vite+TS 支持 VScode 编辑器开发，深度整合了 AI 编程助手 Skill 规范库，项目地址：[获取地址](https://www.wit-ui.com/pricing.html) 不开源**
 
-**移动端跨平台前端架构方案2：Flutter+GetX 支持 VScode 编辑器开发，项目地址：[获取地址](https://www.wit-ui.com/pricing.html) 不开源**
+**移动端跨平台前端架构方案2：Flutter+GetX 支持 VScode 编辑器开发，深度整合了 AI 编程助手 Skill 规范库，项目地址：[获取地址](https://www.wit-ui.com/pricing.html) 不开源**
 
-**Electron 桌面应用前端架构：Electron+Vue3+Pinia+Vite+TS+Element-plus，项目地址：[获取地址](https://www.wit-ui.com/pricing.html) 不开源**
+**移动端跨平台前端架构方案3：ReactNative+Expo 支持 VScode 编辑器开发，深度整合了 AI 编程助手 Skill 规范库，项目地址：[获取地址](https://www.wit-ui.com/pricing.html) 不开源**
 
-**Nwjs 桌面应用（支持 XP 系统）前端架构：Nwjs+Vue2+Vuex+Vite+js+Element-ui，项目地址：[获取地址](https://www.wit-ui.com/pricing.html) 不开源**
+**Electron 桌面应用前端架构：Electron+Vue3+Pinia+Vite+TS+Element-plus，深度整合了 AI 编程助手 Skill 规范库，项目地址：[获取地址](https://www.wit-ui.com/pricing.html) 不开源**
+
+**Nwjs 桌面应用（支持 XP 系统）前端架构：Nwjs+Vue2+Vuex+Vite+js+Element-ui，深度整合了 AI 编程助手 Skill 规范库，项目地址：[获取地址](https://www.wit-ui.com/pricing.html) 不开源** 
 
 **[开发文档官方网址：https://www.wit-ui.com](https://www.wit-ui.com)**
 

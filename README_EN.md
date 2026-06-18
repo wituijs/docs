@@ -26,15 +26,17 @@
 
 ## 🔊 Multi-Platform Support
 
-**Web Frontend Architecture: Vue3+Pinia+Vite+TS+Element-plus, Project URL: [Get Access](https://www.wit-ui.com/pricing.html) Not Open Source**
+**Web Frontend Architecture: Vue3+Pinia+Vite+TS+Element-plus, deeply integrated with AI programming assistant Skill specification library, Project URL: [Get Access](https://www.wit-ui.com/pricing.html) Not Open Source**
 
-**Mobile Cross-Platform Frontend Architecture Solution 1: Uniapp+Vue3+Pinia+Vite+TS, Supports VScode Editor Development, Project URL: [Get Access](https://www.wit-ui.com/pricing.html) Not Open Source**
+**Mobile Cross-Platform Frontend Architecture Solution 1: Uniapp+Vue3+Pinia+Vite+TS, Supports VScode Editor Development, deeply integrated with AI programming assistant Skill specification library, Project URL: [Get Access](https://www.wit-ui.com/pricing.html) Not Open Source**
 
-**Mobile Cross-Platform Frontend Architecture Solution 2: Flutter+GetX, Supports VScode Editor Development, Project URL: [Get Access](https://www.wit-ui.com/pricing.html) Not Open Source**
+**Mobile Cross-Platform Frontend Architecture Solution 2: Flutter+GetX, Supports VScode Editor Development, deeply integrated with AI programming assistant Skill specification library, Project URL: [Get Access](https://www.wit-ui.com/pricing.html) Not Open Source**
 
-**Electron Desktop Application Frontend Architecture: Electron+Vue3+Pinia+Vite+TS+Element-plus, Project URL: [Get Access](https://www.wit-ui.com/pricing.html) Not Open Source**
+**Mobile Cross-Platform Frontend Architecture Solution 3: ReactNative+Expo, Supports VScode Editor Development, deeply integrated with AI programming assistant Skill specification library, Project URL: [Get Access](https://www.wit-ui.com/pricing.html) Not Open Source**
 
-**Nwjs Desktop Application (Supports XP System) Frontend Architecture: Nwjs+Vue2+Vuex+Vite+js+Element-ui, Project URL: [Get Access](https://www.wit-ui.com/pricing.html) Not Open Source**
+**Electron Desktop Application Frontend Architecture: Electron+Vue3+Pinia+Vite+TS+Element-plus, deeply integrated with AI programming assistant Skill specification library, Project URL: [Get Access](https://www.wit-ui.com/pricing.html) Not Open Source**
+
+**Nwjs Desktop Application (Supports XP System) Frontend Architecture: Nwjs+Vue2+Vuex+Vite+js+Element-ui, deeply integrated with AI programming assistant Skill specification library, Project URL: [Get Access](https://www.wit-ui.com/pricing.html) Not Open Source**
 
 **[Development Documentation Official Website: https://www.wit-ui.com](https://www.wit-ui.com)**
 
