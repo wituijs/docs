@@ -1,11 +1,14 @@
 # witPlayer 视频播放器组件 %{#witPlayer}%
 
-`witPlayer`是一个轻量级视频播放器组件，支持 MP4、HLS/M3U8、直播流，完美适配移动端。体积小巧仅12KB（Gzipped），零依赖，100% TypeScript编写，提供简洁易用的API接口。[查看效果>>](https://www.wit-ui.com/witplayer/#demo)
+`witPlayer`是一个轻量级视频播放器组件，支持 MP4、HLS/M3U8、直播流，完美适配移动端。支持 P2P 加速：免费公共 tracker 零成本开启，swarm 增长后可一行配置切换自建 tracker；AI 动态去水印：OCR 自动识别画面广告水印并实时高斯模糊打码，还原干净观看画面；AI 动态语言转字幕：自动识别视频语音内容并实时生成字幕。体积小巧仅249KB（Gzipped），零依赖，100% TypeScript编写，提供简洁易用的API接口。[查看效果>>](https://www.wit-ui.com/witplayer/#demo)
 
 ## 特性 %{#features}%
 
 - **多格式支持**：支持 MP4、HLS/M3U8、FLV 等主流视频格式
 - **直播支持**：完美支持 HLS 直播流，低延迟播放
+- **P2P 加速**：⚡ 内置免费公共 tracker，`p2p: true` 一行配置零成本开启，节省带宽；swarm 规模增长后可通过 `p2pTrackers` 一行配置切换自建 tracker（支持与公共 tracker 混用）
+- **AI 动态去水印**：🧹 OCR 自动识别画面中的广告文字水印（棋牌/捕鱼/注册等）并实时高斯模糊打码，还原干净观看画面
+- **AI 动态语言转字幕**：🗣️ 自动识别视频语音内容并实时生成字幕
 - **移动端适配**：触摸交互流畅，响应式布局
 - **轻量易用**：体积小巧，API 简洁，快速集成
 - **弹幕支持**：支持发送弹幕功能
