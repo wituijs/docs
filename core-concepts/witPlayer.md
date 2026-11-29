@@ -1,13 +1,15 @@
 # witPlayer 视频播放器组件 %{#witPlayer}%
 
-`witPlayer`是一个轻量级视频播放器组件，支持 MP4、HLS/M3U8、直播流，完美适配移动端。支持 P2P 加速：免费公共 tracker 零成本开启，swarm 增长后可一行配置切换自建 tracker；AI 动态去水印：OCR 自动识别画面广告水印并实时高斯模糊打码，还原干净观看画面；AI 动态语言转字幕：自动识别视频语音内容并实时生成字幕。体积小巧仅249KB（Gzipped），零依赖，100% TypeScript编写，提供简洁易用的API接口。[查看效果>>](https://www.wit-ui.com/witplayer/#demo)
+`witPlayer`是一个轻量级视频播放器组件，支持 MP4、HLS/M3U8、直播流，完美适配移动端。支持 P2P 加速：免费公共 tracker 零成本开启，swarm 增长后可一行配置切换自建 tracker；AI 动态去水印：OCR 自动识别画面广告水印并实时高斯模糊打码，还原干净观看画面；AI 动态语言转字幕：自动识别视频语音内容并实时生成字幕；H5 投屏与小窗口：一键投屏到电视大屏，支持画中画悬浮观看，不支持时自动隐藏；AI 陪看问答：截取画面或上传图片向 AI 提问，结合播放时间智能解答观影疑问。体积小巧仅249KB（Gzipped），零依赖，100% TypeScript编写，提供简洁易用的API接口。[查看效果>>](https://www.wit-ui.com/witplayer/#demo)
 
 ## 特性 %{#features}%
 
 - **多格式支持**：支持 MP4、HLS/M3U8、FLV 等主流视频格式
 - **直播支持**：完美支持 HLS 直播流，低延迟播放
-- **P2P 加速**：⚡ 内置免费公共 tracker，`p2p: true` 一行配置零成本开启，节省带宽；swarm 规模增长后可通过 `p2pTrackers` 一行配置切换自建 tracker（支持与公共 tracker 混用）
+- **P2P 加速**：⚡ 内置公共 tracker，默认开启，零成本节省带宽；swarm 规模增长后可通过 `p2pTrackers` 一行配置切换自建 tracker（支持与公共 tracker 混用）
 - **AI 动态去水印**：🧹 OCR 自动识别画面中的广告文字水印（棋牌/捕鱼/注册等）并实时高斯模糊打码，还原干净观看画面
+- **H5 投屏与小窗口**：📺 一键投屏到电视大屏（Remote Playback / AirPlay），支持画中画悬浮小窗，不支持时自动隐藏
+- **AI 陪看问答**：🤖 截取画面或从相册上传图片向 AI 提问，结合播放时间智能解答，支持 DeepSeek-V4 / Qwen-VL / GPT-4o 等视觉模型
 - **AI 动态语言转字幕**：🗣️ 自动识别视频语音内容并实时生成字幕
 - **移动端适配**：触摸交互流畅，响应式布局
 - **轻量易用**：体积小巧，API 简洁，快速集成
@@ -130,6 +132,72 @@ P2P 加速来自观看同一视频的观众互连，单窗口无节点属正常�
 首次开启需下载约 1.6MB 中文语言包；识别为后台低频截帧，不影响播放流畅度。若视频服务器禁止跨域读取像素（原生 mp4 / Safari 原生 HLS），徽标会红字提示。
 :::
 
+### H5 投屏与小窗口 %{#cast}%
+
+开启后播放器右上角显示「投屏」按钮，基于浏览器 Remote Playback API 弹出系统设备选择框，把视频投到电视等大屏设备。能否投屏成功取决于三个条件：
+
+1. **浏览器支持** — Android Chrome/桌面 Chrome 走 Remote Playback API，Safari/iPhone Safari 走系统 AirPlay 面板；Firefox 及多数 App 内嵌 WebView 不支持，此时投屏按钮自动隐藏
+2. **可发现的投屏设备** — 同一网络里存在 Chromecast/AirPlay 设备
+3. **视频服务器允许跨域** — CDN 需放行投屏所需请求
+
+另有「小窗口」画中画按钮（参数 `pip` 默认显示，传 `pip:false` 可隐藏，仅右上角入口）：桌面/Android Chrome 走标准画中画，iPhone Safari（iOS 14+）走 webkit 模式，不支持时自动隐藏，与投屏按钮并排。
+
+投屏按钮默认显示（参数 `cast`，默认 `true`，传 `cast:false` 隐藏），浏览器不支持时按钮自动隐藏，无需额外判断：
+
+```html
+<script>
+  const player = new witplayer({
+    container: '#player',
+    src: 'video.m3u8',
+    isM3u8: true,
+    cast: true
+  })
+</script>
+```
+
+:::tip
+投屏状态全程有 toast 反馈（正在连接/已连接/已断开/未发现设备），用户取消设备选择不会打扰。注意：小窗与投屏画面均为原始视频，无法应用 AI 去水印遮罩，操作时播放器会给出提示。
+:::
+
+### AI 陪看问答 %{#aiChat}%
+
+开启后播放器右上角显示「陪看问答」入口，点击弹出侧边面板：点相机按钮**截取当前画面**或从相册上传图片，输入问题发送，AI 结合图片与当前播放时间回答。图片以 OpenAI 兼容 image_url + base64 格式发送，主流视觉模型（DeepSeek-V4、Qwen-VL、GLM-4V、GPT-4o 等）均支持，兼容移动端。
+
+两种配置方式：
+
+1. **前端直连** — `aiChatConfig` 传 `baseUrl + apiKey + model`（⚠️ Key 会暴露在前端，仅限演示/内部使用）
+2. **自定义后端（推荐）** — `aiChatConfig` 只传 `api`，Key 由后端保管。前端 POST `{ question, screenshot, videoTime }`，返回 `{ answer }` 或 OpenAI 兼容格式
+
+```html
+<script>
+  const player = new witplayer({
+    container: '#player',
+    src: 'video.m3u8',
+    isM3u8: true,
+    aiChat: true,
+    aiChatConfig: {
+      // 方式一：前端直连（⚠️ Key 暴露在前端，仅限演示/内部）
+      baseUrl: 'https://api.deepseek.com/v1', // DeepSeek 兼容端点
+      apiKey: 'sk-xxx',
+      model: 'deepseek-flash',  // 非推理模型，响应快；或 deepseek-v4-pro / qwen-vl-max / glm-4v 等
+      timeout: 30000,
+      maxTokens: 4096           // 推理模型建议调大，避免思考过程耗尽 token
+    },
+    // 影片上下文：回答更贴合当前影片（须与当前视频一致；字符串或对象均可）
+    aiChatContext: {
+      title: '影片名', year: 2024, genre: '类型',
+      synopsis: '一句话剧情简介'
+    }
+    // 方式二：自定义后端（推荐，Key 由后端保管），只需一行：
+    // aiChatConfig: { api: 'https://your.server/ai/qa' }
+  })
+</script>
+```
+
+:::tip
+若截图失败提示跨域，说明视频服务器未放行像素读取；生产环境建议用自定义后端模式，避免 Key 泄露。
+:::
+
 ## API
 
 ### 初始化配置
@@ -148,6 +216,11 @@ P2P 加速来自观看同一视频的观众互连，单窗口无节点属正常�
 | `onP2pStats` | [`Function`] | - | P2P 加速数据回调，每秒触发（`percent` 加速占比、`speed` P2P速度、`peers` 节点数等） |
 | `aiWatermark` | [`Boolean`] | `false` | 开启 AI 动态去水印 |
 | `aiWatermarkConfig` | [`Object`] | - | AI 去水印配置：`tesseractCdn`（必填，OCR 引擎 CDN）、`langPath`（必填，中文语言包 CDN）、`keywords`（可选，广告关键词） |
+| `cast` | [`Boolean`] | `true` | 显示投屏按钮，浏览器不支持时自动隐藏 |
+| `pip` | [`Boolean`] | `true` | 显示画中画小窗按钮，不支持时自动隐藏 |
+| `aiChat` | [`Boolean`] | `false` | 开启 AI 陪看问答 |
+| `aiChatConfig` | [`Object`] | - | 陪看问答配置：前端直连传 `baseUrl`、`apiKey`、`model`、`timeout`、`maxTokens`；自定义后端（推荐）只传 `api` |
+| `aiChatContext` | [`Object, String`] | - | 影片上下文（`title`/`year`/`genre`/`synopsis`），回答更贴合当前影片，须与当前视频一致 |
 
 ### 方法
 
