@@ -1,12 +1,12 @@
-﻿<p align="center">
+﻿﻿<p align="center">
   <img alt="logo" src="https://www.wit-ui.com/logo.png" width="160">
 </p>
 
 <h1 align="center">Wit-ui</h1>
 
 <p align="center">
-  <strong>Large-Scale System Micro-Frontend Architecture · Multi-Platform</strong><br>
-  Precise Skill Control · AI Code Generation · Screenshot-to-Code · 8x Development Efficiency
+  <strong>AI Full-Stack Fusion: An Integrated Build System for Contracts, Code & Delivery</strong><br>
+  Contracts as the single source of truth, Monorepo as the unified view, AI as the cross-platform execution engine — fusing micro-frontend multi-platform unification with Spring Cloud microservices
 </p>
 
 <p align="center">
@@ -31,6 +31,83 @@
 
 ---
 
+## 🏛️ Architecture Layers Overview
+
+| Layer | Module | Core Capabilities |
+| --- | --- | --- |
+| **🎨 Product Design Layer** | Design-to-Code | Feed designs/prototypes directly into AI to generate multi-platform page code; design tokens and component specs reused with generation; design finalization triggers generation in parallel with development |
+| **⚙️ Engineering Layer** | Contract-Driven Generation | OpenAPI contracts as the single source of truth; Java → contract → TS one-way generation; contract changes trigger codegen and expose type mismatches at compile time; AI performs cross-platform atomic changes |
+| **🚀 Delivery Pipeline Layer** | AI-Augmented DevOps | Dual pipelines + contract-triggered linkage; affected-only builds; contract tests + E2E validate fusion consistency; AI generates tests, reviews code and deployment configs |
+| **🏗️ Target Architecture Layer** | Multi-Platform Unified Full-Stack | Micro-frontends unify multi-platform; Spring Cloud microservices split by business domain; BFF adapts each client; one backend serves all platforms with independent deployment |
+| **☁️ Infrastructure Layer** | Cloud-Native Architecture | K8s orchestration + service mesh + IaC; codified, reproducible environments; elastic scaling, rolling updates and self-healing |
+| **🧩 Engineering Collaboration Layer** | Monorepo | pnpm workspace + Gradle multi-module + Nx in one repository; a single commit covers frontend, backend and contracts; AI performs atomic cross-platform changes with full-stack context |
+| **🔗 Tri-State Collaborative Debugging** | Full-Platform AI-Driven | Frontend, backend and database in the same contract and code view — AI generates, changes and validates all three states in sync; debugging shifts to pre-commit with automated pipeline validation |
+
+---
+
+## 📁 Directory Structure (Dual Build Systems)
+
+```text
+wit-fusion/
+├── pnpm-workspace.yaml          # Frontend & shared packages
+├── nx.json                       # Cross JS / Gradle project graph & task orchestration
+├── apps/                         # Frontend: micro-frontend shell, mobile, desktop, mini-program
+│   ├── web-shell/                # Micro-frontend base
+│   ├── web-sub-app-*/            # Micro-apps
+│   ├── mobile/
+│   ├── desktop/
+│   └── miniapp/
+├── services/                     # Backend: Spring Cloud microservices
+│   ├── pom.xml                   # or settings.gradle (parent POM / multi-module aggregation)
+│   ├── user-service/
+│   ├── order-service/
+│   └── gateway/
+├── contracts/                    # Contract layer: OpenAPI specs (single source of truth)
+│   ├── user-api.yaml
+│   └── order-api.yaml
+└── packages/                     # Cross-platform shared (TS)
+    ├── api-client/               # Typed client generated from contracts
+    ├── ui/
+    ├── types/                    # Shared types generated from contracts
+    └── config/
+```
+
+> **AI-driven tri-state collaboration across the full platform**: frontend, backend and database live in the same contract and the same code view — generated, changed and verified in sync by AI.
+
+#### How the Three States Collaborate & Debug Together
+
+| State | Traditional Debugging | AI-Driven Tri-State Collaboration |
+| --- | --- | --- |
+| **Data (Database)** | Backend creates tables first; frontend unaware of fields, waiting for API docs | Schema change triggers downstream: AI syncs entities, DTOs, contracts and frontend types |
+| **Backend (Spring Cloud)** | Controllers written first, docs lag behind | Contract derived from Schema; backend implementation generated/modified with the contract |
+| **Frontend (Multi-Platform)** | Handwritten API types; field mismatches found during debugging | Types generated from contracts; Schema field change → compile-time error on the frontend |
+| **Debug Timing** | All three sides finished, then debug in a test environment | Consistency verified in the Monorepo pre-commit; debugging shifts earlier |
+| **Validation** | Manual page clicks, log reading, field comparison | Contract tests + Schema migration tests + automated E2E |
+
+> **Key change**: debugging is no longer "three people scheduling a meeting to align on APIs" — AI completes all three states in a single task and the pipeline automatically validates tri-state consistency. Humans review AI changes instead of acting as the "human synchronizer" between states.
+
+#### Technical Anchors: Two Chains Between States
+
+- **Chain 1: Schema → Backend → Contract** — Database migration scripts (Flyway/Liquibase) or ORM entity changes → AI generates/modifies Spring entities, DTOs, Repositories and Controllers → OpenAPI produced via springdoc-openapi or contract-first.
+- **Chain 2: Contract → Frontend Types & Calls** — OpenAPI contract → openapi-typescript / orval generates TS types and API clients → consumed uniformly by all platforms (Web, mobile, mini-program, desktop) → field mismatches exposed at compile time.
+
+The AI execution loop: **change Schema → change Java entities & DTOs → update contract → re-run codegen → fix frontend compile errors → run contract & migration tests → one commit**. This loop only works in a Monorepo — tri-state code, migration scripts, contract files and generated artifacts all live in one workspace, giving AI full context.
+
+---
+
+### Traditional Development vs. AI Full-Stack Fusion
+
+| Layer | Traditional Development | AI Full-Stack Fusion | Core Difference |
+| --- | --- | --- | --- |
+| 🎨 Product Design | Designers deliver mockups, developers replicate them, details often drift | Hand the design to AI, get multi-platform pages directly | Designs become code directly, no manual translation |
+| ⚙️ Engineering | Frontend and backend work separately, APIs synced verbally | Contracts defined once, code generated from them | Change an API once, both sides update together — no mismatches |
+| 🚀 Delivery Pipeline | Separate pipelines; issues surface during debugging | Automated tests + only build what changed | Integration problems caught at commit time, not at launch |
+| 🏗️ Target Architecture | One system per platform, reinventing the wheel | One set of microservices serves every platform | Write business logic once — Web, App and mini-programs all use it |
+| ☁️ Infrastructure | Manual environment setup and scaling | Containers deploy and scale automatically | Environment config lives in code — runs the same everywhere |
+| 🧩 Engineering Collaboration | Code split across several repos, constantly shuttled | All code managed in one repository | Change once, frontend and backend update together — no triple releases |
+
+---
+
 ## 🔊 Multi-Platform Support
 
 | Platform | Tech Stack | Editor |
@@ -39,21 +116,21 @@
 | **Mobile Solution 1** | Uniapp + Vue3 + Pinia + Vite + TS | VSCode |
 | **Mobile Solution 2** | Flutter + GetX | VSCode |
 | **Mobile Solution 3** | ReactNative + Expo | VSCode |
+| **Mini-Program** | Uniapp + Vue3 + Pinia + Vite + TS (WeChat / Alipay / Douyin) | VSCode |
 | **Desktop** | Electron + Vue3 + Pinia + Vite + TS + Element Plus | VSCode |
-| **Desktop (XP Supported)** | Nwjs + Vue2 + Vuex + Vite + JS + Element UI | VSCode |
 
-> All solutions are deeply integrated with the AI programming assistant Skill specification library.
->
-> 📖 Development documentation official website: <https://www.wit-ui.com>
+> All solutions are deeply integrated with the AI programming assistant Skill specification library: designs/prototypes → AI generates multi-platform page code, unified output by the same fusion system.
 
 ## 🔊 Installation Instructions
 
+> This project is an **integrated full-stack system with both frontend and backend** — it includes not only multi-platform frontend applications but also a Spring Cloud microservice backend. Both must be deployed together.
+>
+> The backend adopts the **Spring Cloud standard architecture based on RuoYi admin system**: <https://doc.ruoyi.vip/>
+
 ```bash
-# ========== Environment Preparation ==========
+# ========== Environment Preparation (Frontend) ==========
 # Windows 10 install node: node-v20.19.1-x64.msi(https://nodejs.org/download/release/v20.19.1/node-v20.19.1-x64.msi)
-# VSCode Chinese language plugin: Chinese (Simplified) (must install)
 # VSCode quick syntax sugar template generation: element-plus-helper (enter wit- command in vue page to quickly generate syntax sugar template / enter el- to quickly generate code) (must install)
-# VSCode code linting: Eslint (must install)
 # CSS compilation format validation: stylelint (must install)
 # Vue3 TS formatting: Vue - Official (must install)
 # Import auto-completion: Auto Import (must install)
@@ -63,7 +140,7 @@
 # View git commit history: Git History (optional)
 
 # ========== Clone Project ==========
-git clone https://github.com/wituijs/wit-admin.git
+git clone https://github.com/wituijs/wit-fusion.git
 
 # ========== Package Managers & Registry ==========
 npm install -g pnpm                                  # Install pnpm
@@ -91,6 +168,110 @@ yarn cache dir                                       # yarn view cache path
 yarn cache clean                                     # yarn clear cache
 ```
 
+### Backend Deployment (Spring Cloud Microservices)
+
+```bash
+# ========== Environment Preparation (Backend) ==========
+# JDK 17+, Maven 3.8+, MySQL 8.0, Redis 6+, Nacos 2.x (registry & config center)
+
+# ========== Clone & Initialize ==========
+git clone <backend-repo-url>                         # Clone backend project (Gradle multi-module)
+# Execute initialization scripts in sql/ against MySQL
+# Import config files from config/ into the Nacos console
+
+# ========== Local Development ==========
+# Start infrastructure first: MySQL, Redis, Nacos
+# Start services in order: gateway -> auth -> system, then business modules
+
+# ========== Production Deployment ==========
+mvn clean package -DskipTests                        # Maven packaging (or gradle bootJar)
+# Each microservice deployed as a jar, exposed via the gateway
+# Recommended: Docker images + Kubernetes orchestration (health checks, autoscaling, rolling updates)
+```
+
+#### Standard Microservice Deployment
+
+The backend is based on the RuoYi-Cloud standard microservice architecture. Full deployment docs: <https://doc.ruoyi.vip/ruoyi-cloud/>
+
+Standard deployment steps:
+
+```bash
+# 1. Start infrastructure (MySQL, Redis, Nacos)
+#    Use the docker-compose.yml above to launch them in one command
+
+# 2. Initialize databases
+#    Run sql/ry-cloud/ry_config_*.sql (Nacos config database)
+#    Run sql/ry-cloud/ry_*.sql (business databases)
+
+# 3. Import Nacos configuration
+#    Import configs from sql/ry-cloud/ry_config_*.sql into the Nacos console
+#    Update MySQL/Redis connections in application-dev.yml
+
+# 4. Package
+mvn clean package -DskipTests
+
+# 5. Start services in order
+#    Nacos -> gateway -> auth -> system -> other business modules
+```
+
+#### Recommended Component Versions
+
+| Component | Recommended Version | Notes |
+| --- | --- | --- |
+| JDK | 17 / 21 (LTS) | Spring Cloud 2023.x requires JDK 17+ |
+| Maven | 3.8+ | Or Gradle 8.x multi-module build |
+| MySQL | 8.0+ | Master-slave optional, depends on business scale |
+| Redis | 6.2+ / 7.x | Cache, distributed locks, token storage |
+| Nacos | 2.2+ | Registry + config center, cluster deployment recommended |
+| Sentinel | 1.8+ | Flow control & degradation (optional) |
+
+#### Launch Infrastructure with Docker Compose
+
+```yaml
+# docker-compose.yml —— Quickly spin up MySQL + Redis + Nacos for local/testing
+version: "3.8"
+services:
+  mysql:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: root123
+    ports: ["3306:3306"]
+    volumes:
+      - ./sql:/docker-entrypoint-initdb.d   # Auto-run init scripts on first start
+  redis:
+    image: redis:7
+    ports: ["6379:6379"]
+  nacos:
+    image: nacos/nacos-server:v2.2.3
+    environment:
+      MODE: standalone
+    ports: ["8848:8848", "9848:9848"]
+```
+
+```bash
+docker compose up -d                                  # Launch infrastructure in one command
+```
+
+#### Hosting Frontend Assets (Nginx)
+
+```nginx
+server {
+    listen 80;
+    root /usr/share/nginx/html;                       # Frontend build output (npm run build)
+    index index.html;
+
+    location / {
+        try_files $uri $uri/ /index.html;             # History router fallback
+    }
+
+    location /api/ {
+        proxy_pass http://gateway:8080/;              # Reverse proxy to Spring Cloud gateway
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+    }
+}
+```
+
 ## 🔊 Startup Process
 
 Understanding the entire framework workflow will greatly help our future development. The following is the framework workflow for accessing a webpage, logic code `src/wit/plugins/permissions.js`.
@@ -113,6 +294,6 @@ Modern browsers and Internet Explorer 11+.
 
 ## 🔊 License
 
-[MIT](https://github.com/wituijs/wit-admin/blob/main/LICENSE)
+[MIT](https://github.com/wituijs/wit-fusion/blob/main/LICENSE)
 
 Copyright (c) 2019-present Wit-ui

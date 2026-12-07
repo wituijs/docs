@@ -2,12 +2,12 @@
 layout: home
 
 title: Wit-ui
-titleTemplate: 精准Skill锁边界 AI智能填充 截图即代码 让开发效率×8，大型系统 Monorepo模块化微前端架构，完全解耦、独立部署、不受前端技术框架限制。一个代码库里统一管理多个项目，每个项目都是一个独立的前端应用，Wit-ui支持桌面端/web端/小程序端/移动端/web端脚手架：快速构成企业级中后台前端解决方案。
+titleTemplate: AI 全栈融合体：契约、代码与交付的一体化构建体系。以契约为单一事实来源，以 Monorepo 为统一视图，以 AI 为跨端执行引擎，融合微前端多端统一与 Spring Cloud 微服务架构。
 
 hero:
   name: Wit-ui
-  text: "精准Skill锁边界\nAI智能填充 截图即代码\n让开发效率×8"
-  tagline: "完全解耦、独立部署、不受前端技术框架限制。\n一个代码库里统一管理多个项目，每个项目都是一个独立的前端应用。"
+  text: "AI 全栈融合体\n契约、代码与交付的一体化构建体系"
+  tagline: "以契约为单一事实来源，以 Monorepo 为统一视图，以 AI 为跨端执行引擎，融合微前端多端统一与 Spring Cloud 微服务架构"
   image:
     src: /logokai.png
     alt: Wit-ui
@@ -24,18 +24,22 @@ hero:
     #   link: https://www.vuemastery.com/pinia?coupon=PINIA-DOCS&via=eduardo
 
 features:
-  - title: 💡 主流前端技术架构
-    details: 采用最新前端架构Vue3+Pinia+Vite+TS+Element-plus，支持JavaScript、TypeScript，精准Skills控制，让开发效率提升8~10倍。
-  - title: ⚙️ 自动智能化
-    details: 各类组件自动化导入，智能化检查TS语法错误与提示都能给你更好的开发体验，声明式Skill定边界，截图即代码上生产。
-  - title: 🛠️ 集成常用组件多达几十种
-    details: 统一的搜索区域组件与表格区域组件等各类大数据展示组件，统一UI风格，代码书写格式与渲染性能优化。
-  - title: 📰 集成几十种产品页面交互效果
-    details: 无须设计出效果图片，无须产品出原型图，前端直接写页面，节省项目快发时间，短短几行代码就能实现一个复杂的前端页面交互。
-  - title: 🖼️ 精美UI界面与精巧业务交互组件
-    details: 累计完成5种布局，3种主题，无数种颜色搭配，覆盖绝大多数使用场景，同时集成大屏模板与门户模板，大幅提升开发效率。
-  - title: 💻 Monorepo架构统一管理与高效复用
-    details: Monorepo通过pnpm workspaces将主应用、多个微应用以及共享的组件和工具库集中在一个代码仓库中。
+  - title: 🎨 产品设计层 · Design-to-Code
+    details: 设计稿/原型直接输入AI生成多端页面代码，设计令牌与组件规范随生成复用，多端风格一致，设计定稿即触发生成，设计与开发并行。
+  - title: ⚙️ 工程实现层 · 契约驱动生成
+    details: OpenAPI契约为单一事实来源，Java→契约→TS单向生成，契约变更触发codegen，编译期暴露类型不一致，AI一次任务完成跨端原子变更。
+  - title: 🚀 交付流水线层 · AI增强DevOps
+    details: 双流水线+契约触发联动，affected只构建受影响部分，契约测试+E2E在流水线验证融合体一致性，AI生成测试、审查代码与部署配置。
+  - title: 🏗️ 目标架构层 · 多端统一全栈架构
+    details: 微前端统一多端，Spring Cloud微服务按业务域拆分，BFF适配各端，一套后端服务多端消费，微应用/微服务独立部署并行迭代。
+  - title: ☁️ 基础设施层 · 云原生架构
+    details: K8s编排+服务网格+IaC，环境配置代码化、可复现，弹性伸缩自动触发，滚动更新与自愈，支撑微服务与多端产物的弹性治理。
+  - title: 🧩 工程协同层 · Monorepo
+    details: pnpm workspace+Gradle多模块+Nx统一仓库，workspace:*软链即时生效，一次提交覆盖前后端与契约，AI在完整全栈上下文中做原子化跨端变更。
+  - title: 🔗 三态协同联调 · 全端AI驱动
+    details: 前端、后端与数据库在同一契约与同一代码视图中，由AI同步生成、同步变更、同步验证，联调前移至提交前，流水线自动验证三态一致。
+  - title: 💎 确定性 · 自验证兜底
+    details: 让数据库变更从最怕的事变成可控的事，回归范围从全量猜变成精确算，前后端争议回到事实来源，契约与Schema成为多端复用资产，AI产出有自动验证兜底——用人当同步器的成本换成融合体自验证的确定性。
 ---
 
 <script setup lang="ts">

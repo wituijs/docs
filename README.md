@@ -5,8 +5,8 @@
 <h1 align="center">Wit-ui</h1>
 
 <p align="center">
-  <strong>大型系统微前端架构 · 多端</strong><br>
-  精准 Skill 控权 · AI 智能填码 · 截图即代码 · 让开发效率 ×8
+  <strong>AI 全栈融合体：契约、代码与交付的一体化构建体系</strong><br>
+  以契约为单一事实来源，以 Monorepo 为统一视图，以 AI 为跨端执行引擎，融合微前端多端统一与 Spring Cloud 微服务架构
 </p>
 
 <p align="center">
@@ -23,7 +23,9 @@
   <img src="https://img.shields.io/badge/Element_Plus-2.x-409eff?logo=element&logoColor=white" alt="Element Plus">
 </p>
 
-> **10w 级企业内部系统前端架构**，几十个知名企业中后台实践，2026 年最新前端架构让开发效率提升 **8~10 倍**。
+> **10w 级企业级全端全栈架构**，几十个知名企业中后台实践，2026 年最新 AI 全栈融合体系让开发效率提升 **8~10 倍**。
+>
+> **核心链路**：需求/原型 → AI 生成 UI 设计稿与设计规范 → Design-to-Code 生成微前端微应用与多端页面 → AI 生成 BFF/微服务骨架与接口契约 → AI 增强的 CI/CD 完成构建部署。
 >
 > 冰冻三尺，非一日之寒；积土成山，非斯须之作。十年磨剑终成锋，一朝破竹势如虹——纸上得来终觉浅，绝知此事要躬行。
 
@@ -31,7 +33,35 @@
 
 ---
 
+## 🏛️ 架构分层总览
+
+| 层 | 模块 | 核心能力 |
+| --- | --- | --- |
+| **🎨 产品设计层** | Design-to-Code | 设计稿/原型直接输入 AI 生成多端页面代码，设计令牌与组件规范随生成复用，设计定稿即触发生成，设计与开发并行 |
+| **⚙️ 工程实现层** | 契约驱动生成 | OpenAPI 契约为单一事实来源，Java → 契约 → TS 单向生成，契约变更触发 codegen，编译期暴露类型不一致，AI 完成跨端原子变更 |
+| **🚀 交付流水线层** | AI 增强 DevOps | 双流水线 + 契约触发联动，affected 只构建受影响部分，契约测试 + E2E 验证融合体一致性，AI 生成测试、审查代码与部署配置 |
+| **🏗️ 目标架构层** | 多端统一全栈架构 | 微前端统一多端，Spring Cloud 微服务按业务域拆分，BFF 适配各端，一套后端服务多端消费，独立部署并行迭代 |
+| **☁️ 基础设施层** | 云原生架构 | K8s 编排 + 服务网格 + IaC，环境配置代码化、可复现，弹性伸缩、滚动更新与自愈 |
+| **🧩 工程协同层** | Monorepo | pnpm workspace + Gradle 多模块 + Nx 统一仓库，一次提交覆盖前后端与契约，AI 在完整全栈上下文中做原子化跨端变更 |
+
+> 研发态引入生成式 AI，形成从原型/UI 设计稿到代码、从微前端多端页面到微服务骨架的 **Design-to-Code** 与 **Prototype-to-Product** 流水线；目标系统采用 **微前端 + 多端统一 + 微服务 + BFF** 的全端全栈架构，依托云原生基础设施与 Monorepo 工程协同，显著压缩企业级系统的搭建周期。
+
+### 传统开发 vs. AI 全栈融合体
+
+| 层 | 传统开发 | AI 全栈融合体 | 核心差异 |
+| --- | --- | --- | --- |
+| 🎨 产品设计层 | 设计师出图，开发照着还原，常有色差 | 设计稿丢给 AI，直接出多端页面 | 设计稿直接变代码，不用人工翻译 |
+| ⚙️ 工程实现层 | 前后端各写各的，接口靠口头同步 | 接口契约定好，代码自动生成 | 接口一改，前后端一起更新，不怕对不上 |
+| 🚀 交付流水线层 | 各跑各的流水线，问题靠联调发现 | 自动测试 + 只构建改动部分 | 集成问题在提交时就暴露，不等上线 |
+| 🏗️ 目标架构层 | 每个端建一套系统，重复造轮子 | 一套微服务撑起所有端 | 写一次业务逻辑，Web、App、小程序都能用 |
+| ☁️ 基础设施层 | 手动装环境、手动扩容 | 容器自动部署、自动伸缩 | 环境配置写进代码，哪台机器跑都一样 |
+| 🧩 工程协同层 | 代码分好几个仓库，来回搬运 | 所有代码一个仓库统一管理 | 改一处，前后端一起生效，不用发三次版 |
+
+---
+
 ## 🔊 支持多端
+
+> 全部方案均深度整合了 AI 编程助手 Skill 规范库，设计稿/原型 → AI 生成各端页面代码，多端统一由同一融合体输出。
 
 | 端 | 技术栈 | 编辑器 |
 | --- | --- | --- |
@@ -39,21 +69,67 @@
 | **移动端方案 1** | Uniapp + Vue3 + Pinia + Vite + TS | VSCode |
 | **移动端方案 2** | Flutter + GetX | VSCode |
 | **移动端方案 3** | ReactNative + Expo | VSCode |
+| **小程序端** | Uniapp + Vue3 + Pinia + Vite + TS（微信/支付宝/抖音小程序） | VSCode |
 | **桌面端** | Electron + Vue3 + Pinia + Vite + TS + Element Plus | VSCode |
-| **桌面端（支持 XP）** | Nwjs + Vue2 + Vuex + Vite + JS + Element UI | VSCode |
 
-> 全部方案均深度整合了 AI 编程助手 Skill 规范库。
->
-> 📖 开发文档官方网址：<https://www.wit-ui.com>
+## 📁 目录结构（双构建系统并存）
+
+```text
+wit-fusion/
+├── pnpm-workspace.yaml          # 前端与共享包
+├── nx.json                       # 跨 JS / Gradle 的项目图与任务编排
+├── apps/                         # 前端：微前端基座、移动端、桌面端、小程序
+│   ├── web-shell/                # 微前端基座
+│   ├── web-sub-app-*/            # 微应用
+│   ├── mobile/
+│   ├── desktop/
+│   └── miniapp/
+├── services/                     # 后端：Spring Cloud 微服务
+│   ├── pom.xml                   # 或 settings.gradle（父 POM / 多模块聚合）
+│   ├── user-service/
+│   ├── order-service/
+│   └── gateway/
+├── contracts/                    # 契约层：OpenAPI 规范（单一事实来源）
+│   ├── user-api.yaml
+│   └── order-api.yaml
+└── packages/                     # 跨端共享（TS）
+    ├── api-client/               # 由 contracts 生成的类型化客户端
+    ├── ui/
+    ├── types/                    # 由 contracts 生成的共享类型
+    └── config/
+```
+
+> **全端 AI 驱动的三态协同联调**：前端、后端与数据库在同一契约与同一代码视图中，由 AI 同步生成、同步变更、同步验证。
+
+#### 三态如何"同时协作联调"
+
+| 态 | 传统联调 | AI 驱动三态协同 |
+| --- | --- | --- |
+| **数据态（数据库）** | 后端先建表，前端不知道字段，等接口文档 | Schema 变更即触发下游：AI 同步更新实体、DTO、契约、前端类型 |
+| **后端态（Spring Cloud）** | Controller 写完再补文档，文档常滞后 | 契约由 Schema 派生，后端实现与契约同一次生成/修改 |
+| **前端态（多端）** | 手写接口类型，字段对不上靠联调发现 | 类型由契约生成，Schema 改字段 → 前端编译期报错 |
+| **联调时机** | 三方代码都写完，进测试环境联调 | 提交前在 Monorepo 内完成一致性验证，联调前移 |
+| **联调验证** | 人工点页面、看日志、对字段 | 契约测试 + Schema 迁移测试 + E2E 自动验证 |
+
+> **关键变化**：联调不再是"三个人约时间对接口"，而是 AI 在一次任务中把三态改完，流水线自动验证三态一致。人只需要审查 AI 的变更，而不是充当三态之间的"人肉同步器"。
+
+#### 技术落点：三态之间的两条链
+
+- **链一：Schema → 后端 → 契约** —— 数据库迁移脚本（Flyway/Liquibase）或 ORM 实体变更 → AI 同步生成/修改 Spring 实体、DTO、Repository、Controller → 由 springdoc-openapi 或契约优先方式产出 OpenAPI。
+- **链二：契约 → 前端类型与调用** —— OpenAPI 契约 → openapi-typescript / orval 生成 TS 类型与 API 客户端 → 多端（Web、移动端、小程序、桌面端）统一消费 → 编译期暴露字段不一致。
+
+AI 的执行闭环：**改 Schema → 改 Java 实体与 DTO → 更新契约 → 重新 codegen → 修复前端编译错误 → 跑契约测试与迁移测试 → 一次提交**。这条闭环在 Monorepo 中才能成立——三态代码、迁移脚本、契约文件、生成产物都在同一工作区，AI 拥有完整上下文。
 
 ## 🔊 安装说明
 
+> 本项目是一个**前后端一体化全栈体系**，不仅包含前端多端应用，还包含 Spring Cloud 微服务后端，部署时需前后端同时部署。
+>
+> 后端采用 **Spring Cloud 标准架构若依管理系统**：<https://doc.ruoyi.vip/>
+
 ```bash
-# ========== 环境准备 ==========
+# ========== 环境准备（前端） ==========
 # win10 安装 node：node-v20.19.1-x64.msi(https://nodejs.org/download/release/v20.19.1/node-v20.19.1-x64.msi)
-# vscode 中文版插件：Chinese (Simplified)（必须安装）
 # vscode 快速生成语法糖模板：element-plus-helper（vue 页面中输入 wit- 指令即可快速生成语法糖模板 / 输入 el- 快速生成代码）（必须安装）
-# vscode 代码校验：Eslint（必须安装）
 # css 编译时格式校验：stylelint（必须安装）
 # vue3 Ts 格式化：Vue - Official（必须安装）
 # import 引入自动补全：Auto Import（必须安装）
@@ -63,7 +139,7 @@
 # 查看查看 git 提交历史：Git History（可不安装）
 
 # ========== 克隆项目 ==========
-git clone https://github.com/wituijs/wit-admin.git
+git clone https://github.com/wituijs/wit-fusion.git
 
 # ========== 安装包管理器与镜像 ==========
 npm install -g pnpm                                  # 安装 pnpm
@@ -89,6 +165,110 @@ pnpm store path                                      # pnpm 查看缓存路径
 pnpm store prune                                     # pnpm 删除缓存
 yarn cache dir                                       # yarn 查看缓存路径
 yarn cache clean                                     # yarn 删除缓存
+```
+
+### 后端部署（Spring Cloud 微服务）
+
+```bash
+# ========== 环境准备（后端） ==========
+# JDK 17+、Maven 3.8+、MySQL 8.0、Redis 6+、Nacos 2.x（注册中心与配置中心）
+
+# ========== 拉取并初始化 ==========
+git clone <后端仓库地址>                              # 拉取后端工程（Gradle 多模块）
+# 在 MySQL 中执行 sql/ 目录下的初始化脚本
+# 在 Nacos 控制台导入 config/ 目录下的配置文件
+
+# ========== 本地开发 ==========
+# 先启动基础服务：MySQL、Redis、Nacos
+# 按 order：gateway -> auth -> system 等业务模块依次启动
+
+# ========== 生产部署 ==========
+mvn clean package -DskipTests                        # Maven 打包（或 gradle bootJar）
+# 各微服务以 jar 包形式部署，网关统一对外暴露
+# 推荐：Docker 镜像化 + Kubernetes 编排（含健康检查、弹性伸缩、滚动更新）
+```
+
+#### 标准微服务部署方案
+
+后端基于若依 RuoYi-Cloud 标准微服务架构，完整部署文档参考官方手册：<https://doc.ruoyi.vip/ruoyi-cloud/>
+
+标准部署步骤：
+
+```bash
+# 1. 启动基础服务（MySQL、Redis、Nacos）
+#    可用上方 docker-compose.yml 一键拉起
+
+# 2. 初始化数据库
+#    执行 sql/ry-cloud/ry_config_*.sql（Nacos 配置库）
+#    执行 sql/ry-cloud/ry_*.sql（业务库）
+
+# 3. 导入 Nacos 配置
+#    将 sql/ry-cloud/ry_config_*.sql 中的配置导入 Nacos 控制台
+#    修改 application-dev.yml 中的 MySQL/Redis 连接信息
+
+# 4. 打包
+mvn clean package -DskipTests
+
+# 5. 按顺序启动服务
+#    Nacos -> 网关(gateway) -> 认证(auth) -> 系统(system) -> 其他业务模块
+```
+
+#### 基础组件版本推荐
+
+| 组件 | 推荐版本 | 说明 |
+| --- | --- | --- |
+| JDK | 17 / 21（LTS） | Spring Cloud 2023.x 要求 JDK 17+ |
+| Maven | 3.8+ | 或使用 Gradle 8.x 多模块构建 |
+| MySQL | 8.0+ | 主从可选，按业务量决定 |
+| Redis | 6.2+ / 7.x | 缓存、分布式锁、token 存储 |
+| Nacos | 2.2+ | 注册中心 + 配置中心，建议集群部署 |
+| Sentinel | 1.8+ | 流控降级（按需） |
+
+#### Docker Compose 一键启动基础服务
+
+```yaml
+# docker-compose.yml —— 本地/测试环境快速拉起 MySQL + Redis + Nacos
+version: "3.8"
+services:
+  mysql:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: root123
+    ports: ["3306:3306"]
+    volumes:
+      - ./sql:/docker-entrypoint-initdb.d   # 首次启动自动执行初始化脚本
+  redis:
+    image: redis:7
+    ports: ["6379:6379"]
+  nacos:
+    image: nacos/nacos-server:v2.2.3
+    environment:
+      MODE: standalone
+    ports: ["8848:8848", "9848:9848"]
+```
+
+```bash
+docker compose up -d                                  # 一键启动基础服务
+```
+
+#### 前端产物托管（Nginx）
+
+```nginx
+server {
+    listen 80;
+    root /usr/share/nginx/html;                       # 前端打包产物（npm run build 输出）
+    index index.html;
+
+    location / {
+        try_files $uri $uri/ /index.html;             # history 路由回退
+    }
+
+    location /api/ {
+        proxy_pass http://gateway:8080/;              # 反向代理到 Spring Cloud 网关
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+    }
+}
 ```
 
 ## 🔊 启动流程
