@@ -1,5 +1,5 @@
 <template>
-  <h3>{{translations[site.lang]}}</h3>
+  <h3>服务于</h3>
 
   <p>
     <a
@@ -32,7 +32,6 @@
 import sponsors from './sponsors.json'
 import { computed } from 'vue'
 import { useData } from 'vitepress'
-const { site } = useData()
 
 const props = withDefaults(
   defineProps<{
@@ -40,7 +39,7 @@ const props = withDefaults(
     size?: number | string
   }>(),
   {
-    size: 140,
+    size: 80,
   }
 )
 
@@ -52,10 +51,7 @@ const list = computed(() =>
     imgSrc: isDark.value ? sponsor.imgSrcDark : sponsor.imgSrcLight,
   }))
 )
-const translations = {
-  'en-US': 'Silver Sponsors',
-  'zh': '使用者',
-}
+const translations = {}
 </script>
 
 <style scoped>
@@ -74,12 +70,14 @@ const translations = {
 
 p {
   margin: 0;
+  text-align: center;
 }
 
 h3 {
   font-size: 1.35rem;
   font-weight: 600;
   margin: 0.75em 0;
+  text-align: center;
 }
 
 img {

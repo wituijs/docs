@@ -1,12 +1,12 @@
 <template>
   <a
     class="banner cert"
-    href="https://www.wit-ui.com/pricing.html"
+    href="https://qm.qq.com/cgi-bin/qm/qr?k=&jump_from=webapi&authKey="
     target="_blank"
   >
     <span>
       <p class="extra-info">技术咨询</p>
-      <p class="heading">作者微信：wit-ui</p>
+      <p class="heading">QQ群：1137072345</p>
       <p class="extra-info">问题解答</p>
     </span>
   </a>
