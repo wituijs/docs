@@ -65,7 +65,7 @@ git clone https://github.com/wituijs/wit-admin.git
 
 # ========== 安装包管理器与镜像 ==========
 npm install -g pnpm                                  # 安装 pnpm
-npm install -g cnpm --registry=https://registry.npmmirror.com  # 安装淘宝镜像
+npm install -g cnpm --registry=https://registry.npmmirror.com  # 安装淘宝镜像 （可选）
 npm install -g yarn                                  # 安装 yarn
 
 npm config get registry                              # 查看当前 npm 源
