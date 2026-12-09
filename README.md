@@ -39,8 +39,6 @@
 | **移动端方案 1** | Uniapp + Vue3 + Pinia + Vite + TS | VSCode |
 | **移动端方案 2** | Flutter + GetX | VSCode |
 | **移动端方案 3** | ReactNative + Expo | VSCode |
-| **桌面端** | Electron + Vue3 + Pinia + Vite + TS + Element Plus | VSCode |
-| **桌面端（支持 XP）** | Nwjs + Vue2 + Vuex + Vite + JS + Element UI | VSCode |
 
 > 全部方案均深度整合了 AI 编程助手 Skill 规范库。
 >
