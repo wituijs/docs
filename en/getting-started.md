@@ -1,4 +1,4 @@
-# Development Configuration Recommendations %{#jianyi}%
+﻿# Development Configuration Recommendations %{#jianyi}%
 
 - M1 + 8G or higher configuration Mac computer (strongly recommend using Apple Mac Studio or Apple MacBook Pro)
 - Windows 11 + i7 + 16G RAM + SSD
@@ -15,7 +15,6 @@
 
 - Windows 11 install node: [node-v20.19.1-x64](https://nodejs.org/download/release/v20.19.1/node-v20.19.1-x64.msi)
 - VSCode Chinese language plugin: Chinese (Simplified) (optional)
-- VSCode quick syntax sugar template generation: element-plus-helper (enter wit- command in vue page to quickly generate syntax sugar template / enter el- to quickly generate code) (must install)
 - VSCode code linting: Eslint (must install)
 - CSS compilation format validation: stylelint (must install)
 - Vue3 TS formatting: Vue - Official (must install)

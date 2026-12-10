@@ -1,4 +1,4 @@
-# 开发配置建议 %{#jianyi}%
+﻿# 开发配置建议 %{#jianyi}%
 
 - M1 + 8G 以上配置 Mac 电脑 （强烈推荐使用 Apple Mac Studio 或 Apple MacBook Pro）
 - windows11 + i7 + 16G 内存 + 固态硬盘
@@ -15,7 +15,6 @@
 
 - windows11安装node：[node-v20.19.1-x64](https://nodejs.org/download/release/v20.19.1/node-v20.19.1-x64.msi)
 - vscode中文版插件：Chinese (Simplified)（可不安装）
-- vscode快速生成语法糖模板: element-plus-helper（vue页面中输入wit-指令即可快速生成语法糖模板/输入el-快速生成代码）（必须安装）
 - vscode代码校验: Eslint（必须安装）
 - css编译时格式校验: stylelint（必须安装）
 - vue3 Ts格式化: Vue - Official（必须安装）

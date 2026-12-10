@@ -130,7 +130,6 @@ The AI execution loop: **change Schema → change Java entities & DTOs → updat
 ```bash
 # ========== Environment Preparation (Frontend) ==========
 # Windows 10 install node: node-v20.19.1-x64.msi(https://nodejs.org/download/release/v20.19.1/node-v20.19.1-x64.msi)
-# VSCode quick syntax sugar template generation: element-plus-helper (enter wit- command in vue page to quickly generate syntax sugar template / enter el- to quickly generate code) (must install)
 # CSS compilation format validation: stylelint (must install)
 # Vue3 TS formatting: Vue - Official (must install)
 # Import auto-completion: Auto Import (must install)
