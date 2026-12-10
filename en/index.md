@@ -2,11 +2,11 @@
 layout: home
 
 title: Wit-ui
-titleTemplate: "AI Full-Stack Fusion: A Unified Build System for Contracts, Code and Delivery. Align frontend and backend on interface contracts as the single source of truth, manage full-stack code centrally in a Monorepo, let AI drive code generation and automated integration, and deliver multi-terminal applications together with Spring Cloud microservices."
+titleTemplate: "AI Full-Stack Build: Contract as Code, Code as Delivery. Align frontend and backend on interface contracts as the single source of truth, manage full-stack code centrally in a Monorepo, let AI drive code generation and automated integration, and deliver multi-terminal applications together with Spring Cloud microservices."
 
 hero:
   name: Wit-ui
-  text: "AI Full-Stack Fusion\nA Unified Build System for Contracts, Code and Delivery"
+  text: "AI Full-Stack Build\nContract as Code, Code as Delivery"
   tagline: "Align frontend and backend on interface contracts, manage full-stack code centrally in a Monorepo, let AI drive code generation and automated integration, and deliver multi-terminal applications together with Spring Cloud microservices."
   image:
     src: /logokai.png

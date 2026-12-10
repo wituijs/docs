@@ -2,11 +2,11 @@
 layout: home
 
 title: Wit-ui
-titleTemplate: AI 全栈融合体：契约、代码与交付的一体化构建体系。以接口契约为基准对齐前后端，在 Monorepo 中集中管理全栈代码，由 AI 驱动代码生成与自动联调，统一交付多端应用与 Spring Cloud 微服务架构。
+titleTemplate: AI 全栈构建：契约即代码，代码即交付。以接口契约为基准对齐前后端，在 Monorepo 中集中管理全栈代码，由 AI 驱动代码生成与自动联调，统一交付多端应用与 Spring Cloud 微服务架构。
 
 hero:
   name: Wit-ui
-  text: "AI 全栈融合体\n契约、代码与交付的一体化构建体系"
+  text: "AI 全栈构建\n契约即代码 代码即交付"
   tagline: "以接口契约为基准对齐前后端，在 Monorepo 中集中管理全栈代码，由 AI 驱动代码生成与自动联调，统一交付多端应用与 Spring Cloud 微服务架构"
   image:
     src: /logokai.png

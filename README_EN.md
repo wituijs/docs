@@ -5,7 +5,7 @@
 <h1 align="center">Wit-ui</h1>
 
 <p align="center">
-  <strong>AI Full-Stack Fusion: An Integrated Build System for Contracts, Code & Delivery</strong><br>
+  <strong>AI Full-Stack Build: Contract as Code, Code as Delivery</strong><br>
   Contracts as the single source of truth, Monorepo as the unified view, AI as the cross-platform execution engine — fusing micro-frontend multi-platform unification with Spring Cloud microservices
 </p>
 

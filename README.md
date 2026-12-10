@@ -5,7 +5,7 @@
 <h1 align="center">Wit-ui</h1>
 
 <p align="center">
-  <strong>AI 全栈融合体：契约、代码与交付的一体化构建体系</strong><br>
+  <strong>AI 全栈构建：契约即代码，代码即交付</strong><br>
   以契约为单一事实来源，以 Monorepo 为统一视图，以 AI 为跨端执行引擎，融合微前端多端统一与 Spring Cloud 微服务架构
 </p>
 
