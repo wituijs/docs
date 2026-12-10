@@ -2,12 +2,12 @@
 layout: home
 
 title: Wit-ui
-titleTemplate: "Precise Skill boundaries, AI intelligent filling, screenshot to code, 8x development efficiency. Large-scale system Monorepo modular micro-frontend architecture, fully decoupled, independent deployment, not limited by frontend technology frameworks. Manage multiple projects in one codebase, each project is an independent frontend application. Wit-ui supports desktop/web/mini-program/mobile/web scaffolding: quickly build enterprise-level mid-backend frontend solutions."
+titleTemplate: "AI Full-Stack Fusion: A Unified Build System for Contracts, Code and Delivery. Align frontend and backend on interface contracts as the single source of truth, manage full-stack code centrally in a Monorepo, let AI drive code generation and automated integration, and deliver multi-terminal applications together with Spring Cloud microservices."
 
 hero:
   name: Wit-ui
-  text: "Precise Skill boundaries\nAI intelligent filling Screenshot to code\n8x development efficiency"
-  tagline: "Fully decoupled, independent deployment, not limited by frontend technology frameworks.\nManage multiple projects in one codebase, each project is an independent frontend application."
+  text: "AI Full-Stack Fusion\nA Unified Build System for Contracts, Code and Delivery"
+  tagline: "Align frontend and backend on interface contracts, manage full-stack code centrally in a Monorepo, let AI drive code generation and automated integration, and deliver multi-terminal applications together with Spring Cloud microservices."
   image:
     src: /logokai.png
     alt: Wit-ui

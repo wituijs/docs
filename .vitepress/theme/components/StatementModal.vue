@@ -64,7 +64,7 @@
           </div>
 
           <h2>三、坚决否认"闲鱼购买"及"140万违法获利"的谣言</h2>
-          <p>本人的所有软硬件及框架采购，均有正规的支付凭证（详见下方证据）。举报信中所称的"在闲鱼低价购买"纯属无稽之谈。至于捏造本人骗取某项目款140余万元的言论，更是彻头彻尾的诽谤。</p>
+          <p>本人的所有软硬件及框架采购，均有正规的支付凭证（详见证据1）。举报信中所称的"在闲鱼低价购买"纯属无稽之谈。至于捏造本人骗取某项目款140余万元的言论，更是彻头彻尾的诽谤。</p>
           <div class="stmt-evidence stmt-evidence-row">
             <figure>
               <img src="/evidence/xianyu-profile.jpg" alt="闲鱼账号主页" loading="lazy" />
@@ -99,8 +99,8 @@ import { onMounted, ref } from 'vue'
 const visible = ref(false)
 
 onMounted(() => {
-  // 每次刷新页面自动弹出
-  visible.value = true
+  // 弹窗暂时隐藏（需要时改回 visible.value = true）
+  visible.value = false
 })
 
 function close() {
