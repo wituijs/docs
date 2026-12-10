@@ -11,6 +11,8 @@
   title="Watch Video Introduction"
 />
 
+**AI Full-Stack Fusion: A Unified Build System for Contracts, Code and Delivery.** Align frontend and backend on interface contracts as the single source of truth, manage full-stack code centrally in a Monorepo, let AI drive code generation and automated integration, and deliver multi-terminal applications together with Spring Cloud microservices.
+
 Wit-ui originated around September 2019 from a digital project for a chain pharmacy, including PMS system, WMS system, CRM system, MES system, SCM system and other system integrations, as well as P2P platform, P2C platform, video knowledge payment platform. The carriers included WEB, mobile, desktop, advertising machines, etc. Due to the large number of system platforms, tight schedule and heavy tasks, we finally decided to adopt **micro-frontend architecture**, where each module was developed by different teams into sub-applications, and finally integrated into a main application. This is what we call complete decoupling, independent deployment, and not limited by frontend technology frameworks. It supports a large-scale system frontend architecture solution where multiple sub-systems are integrated into one main system. The main application architecture and sub-application architecture were both completed by the author Wit alone, and later the author Wit organized and extracted it to finally form the micro-frontend architecture product series: Wit-ui, including WEB, mobile, desktop and other frontend architectures.
 
 ## Why Should You Use Wit-ui? %{#why-should-i-use-Wit-ui}%

@@ -90,7 +90,7 @@ export const enConfig: LocaleSpecificConfig<DefaultTheme.Config> = {
           ],
         },
         {
-          text: 'Business Components',
+          text: 'Frontend Business Components',
           items: [
             { text: 'witSearch<br>Search', link: '/en/core-concepts/' },
             { text: 'witTable<br>Table', link: '/en/core-concepts/witTable.html' },
