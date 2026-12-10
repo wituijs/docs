@@ -91,7 +91,7 @@ export const zhConfig: LocaleSpecificConfig<DefaultTheme.Config> = {
           ],
         },
         {
-          text: '业务组件',
+          text: '前端业务组件',
           items: [
             { text: 'witSeach<br>搜索', link: '/core-concepts/' },
             { text: 'witTable<br>表格', link: '/core-concepts/witTable.html' },
