@@ -129,7 +129,6 @@ AI 的执行闭环：**改 Schema → 改 Java 实体与 DTO → 更新契约 �
 ```bash
 # ========== 环境准备（前端） ==========
 # win10 安装 node：node-v20.19.1-x64.msi(https://nodejs.org/download/release/v20.19.1/node-v20.19.1-x64.msi)
-# vscode 快速生成语法糖模板：element-plus-helper（vue 页面中输入 wit- 指令即可快速生成语法糖模板 / 输入 el- 快速生成代码）（必须安装）
 # css 编译时格式校验：stylelint（必须安装）
 # vue3 Ts 格式化：Vue - Official（必须安装）
 # import 引入自动补全：Auto Import（必须安装）
